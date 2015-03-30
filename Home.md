@@ -1,9 +1,9 @@
 Welcome to the test wiki!
 
-&gt;style&lt;
+&lt;style&gt;
 .test{
 color:red;
 }
-&gt;/style&lt;
+&lt;/style&gt;
 
 <div class="text">red text</div>
